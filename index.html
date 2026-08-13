@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — GlimmerWall</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --text: #1a1a1a;
+    --muted: #55606b;
+    --accent: #4A55D2;
+    --border: #e2e5e9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14171c;
+      --text: #eef1f5;
+      --muted: #9aa4b0;
+      --accent: #8b93f0;
+      --border: #2a2f37;
+    }
+  }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+  h1 {
+    font-size: 1.9rem;
+    margin-bottom: 4px;
+  }
+  .updated {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin-bottom: 40px;
+  }
+  h2 {
+    font-size: 1.25rem;
+    margin-top: 40px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+  p, li {
+    color: var(--text);
+  }
+  ul {
+    padding-left: 22px;
+  }
+  li {
+    margin-bottom: 8px;
+  }
+  a {
+    color: var(--accent);
+  }
+  .callout {
+    background: color-mix(in srgb, var(--accent) 10%, transparent);
+    border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+    border-radius: 10px;
+    padding: 16px 18px;
+    margin: 24px 0;
+    font-size: 0.95rem;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0;
+    font-size: 0.92rem;
+  }
+  th, td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th {
+    color: var(--muted);
+    font-weight: 600;
+  }
+  footer {
+    margin-top: 56px;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy — GlimmerWall</h1>
+  <p class="updated">Last updated: August 12, 2026</p>
+
+  <div class="callout">
+    <strong>In short:</strong> GlimmerWall does not have its own server or user account. The app connects
+    exclusively to your own Home Assistant server and your own devices (e.g. a Reolink camera) on your
+    local network. All data — dashboard layout, login details, photos — is stored only locally on your
+    tablet. The developer has no access to it.
+  </div>
+
+  <h2>1. Who is responsible for this app</h2>
+  <p>
+    GlimmerWall is developed and maintained by an independent individual developer.
+    Privacy-related questions can be sent to the email address listed in the "Contact" section below.
+  </p>
+
+  <h2>2. What data the app processes</h2>
+  <p>GlimmerWall acts as a control panel for your own Home Assistant system. The table below shows which permissions it uses and why.</p>
+  <table>
+    <tr>
+      <th>Permission / data</th>
+      <th>What it's used for</th>
+      <th>Where it goes</th>
+    </tr>
+    <tr>
+      <td>Home Assistant server address, username, password/token</td>
+      <td>Connecting to your own Home Assistant server, controlling your smart home devices</td>
+      <td>Stored only locally on the device (encrypted storage, Android Keystore). Sent only to the server address you entered yourself — never to the developer.</td>
+    </tr>
+    <tr>
+      <td>Tablet's front camera</td>
+      <td>Optional presence detection (recognizing that someone approached the tablet) to wake the screensaver. Processing happens ENTIRELY on the device (ML Kit).</td>
+      <td>Nowhere. Images are not stored, transmitted, or shared — analyzed "live" and discarded immediately. The feature is disabled by default and must be turned on manually in settings.</td>
+    </tr>
+    <tr>
+      <td>Microphone</td>
+      <td>Two-way talk with a Reolink camera/doorbell (intercom feature)</td>
+      <td>Audio goes directly to your own Reolink device on your local network. Never used without you explicitly tapping the microphone button.</td>
+    </tr>
+    <tr>
+      <td>Photos from the device gallery</td>
+      <td>Choosing your own photo as an avatar for a "Person" tile on the dashboard</td>
+      <td>The selected photo is copied into the app's private storage on the same device. It is never uploaded anywhere else.</td>
+    </tr>
+    <tr>
+      <td>Dashboard layout (tile placement, colors, names)</td>
+      <td>Personalizing the dashboard</td>
+      <td>Stored locally on the device. You can manually export a backup to a file — you then decide where that file goes.</td>
+    </tr>
+    <tr>
+      <td>Camera video (live preview)</td>
+      <td>Displaying a live preview from your own cameras connected via Home Assistant / Reolink</td>
+      <td>The video stream flows directly between your server/camera and the tablet, on your local network. It is not stored or sent to the developer.</td>
+    </tr>
+  </table>
+
+  <h2>3. What the app does NOT do</h2>
+  <ul>
+    <li>It does not have any server or backend of its own — there is nowhere to sign in to except your own Home Assistant.</li>
+    <li>It contains no advertising.</li>
+    <li>It contains no analytics or tracking tools (no Google Analytics, Firebase Analytics, etc.).</li>
+    <li>It does not sell or share data with any third parties.</li>
+    <li>It does not create a user account — there is no sign-up or login to anything other than your own Home Assistant.</li>
+    <li>Android's automatic backup is deliberately disabled — your login details are never included in a phone/tablet cloud backup.</li>
+  </ul>
+
+  <h2>4. Data storage and deletion</h2>
+  <p>
+    All the data described above is stored only locally, on the device the app is installed on. Uninstalling
+    the app permanently removes this data from the device. If you previously exported a manual backup of your
+    dashboard layout to a file, that file stays wherever you saved it — you delete it yourself.
+  </p>
+
+  <h2>5. Children</h2>
+  <p>
+    GlimmerWall is not directed at children and is not designed to knowingly collect data from anyone under
+    13. The app has no sign-up or age-identification mechanism, since it does not collect any personal data
+    beyond what is described above, all of which is processed locally.
+  </p>
+
+  <h2>6. Changes to this policy</h2>
+  <p>
+    If the app's scope changes (e.g. new features requiring new permissions are added), this page will be
+    updated and the date at the top will change. Please check back from time to time.
+  </p>
+
+  <h2>7. Contact</h2>
+  <p>
+    For privacy-related questions about this policy, email: <a href="mailto:sepietras02@gmail.com">sepietras02@gmail.com</a>
+  </p>
+
+  <footer>
+    GlimmerWall — Privacy Policy.
+  </footer>
+</main>
+</body>
+</html>
